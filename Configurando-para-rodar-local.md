@@ -1,3 +1,5 @@
+Depois de clonar este repositório para seu computador, faça o seguinte:
+
        criar Procfile no root, nome do arquivo sem extensão
              web: gunicorn erp.wsgi --log-file -
 
